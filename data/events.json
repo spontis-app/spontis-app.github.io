@@ -1,27 +1,10 @@
 [
   {
-    "source": "Bergen Kino",
-    "title": "Kinovisning",
-    "url": "https://www.bergenkino.no/program",
-    "city": "Bergen",
-    "when": "Fri 10:30 • 10:45 • 11:00 (+79 later)",
-    "venue": "Bergen Kino",
-    "where": "Bergen Kino",
-    "tags": [
-      "cinema",
-      "date"
-    ],
-    "sources": [
-      "Bergen Kino"
-    ],
-    "starts_at": "2026-12-04T10:30:00+01:00"
-  },
-  {
     "source": "Bergen Kunsthall",
-    "title": "2026 4 Dec Perfect Sounds Forever: Vepsestikk – albumslipp + Hekt Landmark Concert",
-    "url": "https://www.kunsthall.no/en/events/3384-2026-12-04/",
+    "title": "2026 5 Dec Perfect Sounds Forever: Kanaan + Frocket Landmark Concert",
+    "url": "https://www.kunsthall.no/en/events/3365-2026-12-05/",
     "city": "Bergen",
-    "when": "Fri 20:30",
+    "when": "Sat 20:30",
     "venue": "Landmark",
     "where": "Landmark",
     "tags": [
@@ -30,23 +13,7 @@
     "sources": [
       "Bergen Kunsthall"
     ],
-    "starts_at": "2026-12-04T20:30:00+01:00"
-  },
-  {
-    "source": "Bergen Kunsthall",
-    "title": "Concert Perfect Sounds Forever: Vepsestikk – albumslipp + Hekt Fri 4 Dec 20:30, Landmark",
-    "url": "https://www.kunsthall.no/en/events/3384-2026-12-04/",
-    "city": "Bergen",
-    "when": "Fri 20:30",
-    "venue": "Landmark",
-    "where": "Landmark",
-    "tags": [
-      "culture"
-    ],
-    "sources": [
-      "Bergen Kunsthall"
-    ],
-    "starts_at": "2026-12-04T20:30:00+01:00"
+    "starts_at": "2026-12-05T20:30:00+01:00"
   },
   {
     "source": "Bergen Kunsthall",
@@ -70,8 +37,8 @@
     "url": "https://www.kulturhusetibergen.no/program?category=Kulturprogram",
     "city": "Bergen",
     "when": "Tue 00:00",
-    "description": "Velkommen til lansering! Nå er det endelig klart for lansering av nyeste nummer av Stikling, med tema \"Nostalgi\"!",
     "venue": "Kulturhuset i Bergen",
+    "description": "Velkommen til lansering! Nå er det endelig klart for lansering av nyeste nummer av Stikling, med tema \"Nostalgi\"!",
     "where": "Kulturhuset i Bergen",
     "tags": [
       "culture",
