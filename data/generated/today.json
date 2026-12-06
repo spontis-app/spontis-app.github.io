@@ -1,34 +1,19 @@
 [
   {
-    "source": "Bergen Kunsthall",
-    "title": "2026 5 Dec Perfect Sounds Forever: Kanaan + Frocket Landmark Concert",
-    "url": "https://www.kunsthall.no/en/events/3365-2026-12-05/",
+    "source": "Bergen Kino",
+    "title": "Kinovisning",
+    "url": "https://www.bergenkino.no/program",
     "city": "Bergen",
-    "when": "Sat 20:30",
-    "venue": "Landmark",
-    "where": "Landmark",
+    "venue": "Bergen Kino",
+    "where": "Bergen Kino",
+    "when": "Sun 10:45 • 11:00 • 11:15 (+85 later)",
     "tags": [
-      "culture"
+      "cinema",
+      "date"
     ],
     "sources": [
-      "Bergen Kunsthall"
+      "Bergen Kino"
     ],
-    "starts_at": "2026-12-05T20:30:00+01:00"
-  },
-  {
-    "source": "Bergen Kunsthall",
-    "title": "Concert Perfect Sounds Forever: Kanaan + Frocket Sat 5 Dec 20:30, Landmark",
-    "url": "https://www.kunsthall.no/en/events/3365-2026-12-05/",
-    "city": "Bergen",
-    "when": "Sat 20:30",
-    "venue": "Landmark",
-    "where": "Landmark",
-    "tags": [
-      "culture"
-    ],
-    "sources": [
-      "Bergen Kunsthall"
-    ],
-    "starts_at": "2026-12-05T20:30:00+01:00"
+    "starts_at": "2026-12-06T10:45:00+01:00"
   }
 ]

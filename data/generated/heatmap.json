@@ -1,9 +1,9 @@
 {
   "Mon": 0,
-  "Tue": 1,
-  "Wed": 1,
+  "Tue": 2,
+  "Wed": 2,
   "Thu": 0,
   "Fri": 5,
-  "Sat": 5,
-  "Sun": 0
+  "Sat": 3,
+  "Sun": 1
 }
