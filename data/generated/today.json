@@ -1,19 +1,40 @@
 [
   {
-    "source": "Bergen Kino",
-    "title": "Kinovisning",
-    "url": "https://www.bergenkino.no/program",
+    "source": "Kulturhuset i Bergen",
+    "title": "Konferanseprogram",
+    "url": "https://www.kulturhusetibergen.no/program?category=Konferanseprogram",
     "city": "Bergen",
-    "venue": "Bergen Kino",
-    "where": "Bergen Kino",
-    "when": "Sun 10:45 • 11:00 • 11:15 (+85 later)",
+    "description": "Vill Vill Vest er en musikk- og bransjefestival som arrangeres i Bergen hver høst. Festivalen består av en konferanse og en musikkfestival og har siden første festivalen i 2016 etablert seg som en viktig musikkfestival og arena for nyetablerte artister.",
+    "when": "Tue 00:00",
+    "venue": "Kulturhuset i Bergen",
+    "where": "Kulturhuset i Bergen",
     "tags": [
-      "cinema",
-      "date"
+      "culture",
+      "dj",
+      "late-night",
+      "live"
     ],
     "sources": [
-      "Bergen Kino"
+      "Kulturhuset i Bergen"
     ],
-    "starts_at": "2026-12-06T10:45:00+01:00"
+    "starts_at": "2026-12-08T00:00:00+01:00"
+  },
+  {
+    "source": "Kulturhuset i Bergen",
+    "title": "Kulturprogram",
+    "url": "https://www.kulturhusetibergen.no/program?category=Kulturprogram",
+    "city": "Bergen",
+    "description": "Velkommen til lansering! Nå er det endelig klart for lansering av nyeste nummer av Stikling, med tema \"Nostalgi\"!",
+    "when": "Tue 00:00",
+    "venue": "Kulturhuset i Bergen",
+    "where": "Kulturhuset i Bergen",
+    "tags": [
+      "culture",
+      "late-night"
+    ],
+    "sources": [
+      "Kulturhuset i Bergen"
+    ],
+    "starts_at": "2026-12-08T00:00:00+01:00"
   }
 ]
