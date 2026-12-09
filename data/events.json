@@ -1,31 +1,12 @@
 [
   {
-    "source": "Kulturhuset i Bergen",
-    "title": "Konsertprogram",
-    "url": "https://www.kulturhusetibergen.no/program?category=Konsertprogram",
-    "city": "Bergen",
-    "when": "Wed 00:00",
-    "venue": "Kulturhuset i Bergen",
-    "description": "Som vanlig akkompagnert av sin dyktige makker Gøran Grini. Denne gangen byr de på materiale fra \"I Heard The Bells On Christmas Day\", som ble sluppet 2023, samt låter fra \"Christmas Island\" og andre perler fra Paal Flaatas rikholdige katalog.",
-    "where": "Kulturhuset i Bergen",
-    "tags": [
-      "culture",
-      "late-night",
-      "live"
-    ],
-    "sources": [
-      "Kulturhuset i Bergen"
-    ],
-    "starts_at": "2026-12-09T00:00:00+01:00"
-  },
-  {
     "source": "Bergen Kunsthall",
-    "title": "Conversation BAS + BAF: Project Stories #16: Tom de Paor (IE) Wed 9 Dec 18:45, Landmark",
+    "title": "2026 9 Dec BAS + BAF: Project Stories #16: Tom de Paor (IE) Landmark Conversation",
     "url": "https://www.kunsthall.no/en/events/3422-2026-12-09/",
     "city": "Bergen",
     "when": "Wed 18:45",
-    "venue": "Landmark",
     "where": "Landmark",
+    "venue": "Landmark",
     "tags": [
       "culture"
     ],
@@ -36,12 +17,46 @@
   },
   {
     "source": "Bergen Kunsthall",
+    "title": "Conversation BAS + BAF: Project Stories #16: Tom de Paor (IE) Wed 9 Dec 18:45, Landmark",
+    "url": "https://www.kunsthall.no/en/events/3422-2026-12-09/",
+    "city": "Bergen",
+    "when": "Wed 18:45",
+    "where": "Landmark",
+    "venue": "Landmark",
+    "tags": [
+      "culture"
+    ],
+    "sources": [
+      "Bergen Kunsthall"
+    ],
+    "starts_at": "2026-12-09T18:45:00+01:00"
+  },
+  {
+    "source": "Kulturhuset i Bergen",
+    "title": "Kulturprogram",
+    "url": "https://www.kulturhusetibergen.no/program?category=Kulturprogram",
+    "city": "Bergen",
+    "when": "Fri 00:00",
+    "where": "Kulturhuset i Bergen",
+    "description": "Vårt faste konsept hvor du får live bakgrunns-jazzmusikk med profesjonelle musikere som studerer på Grieg Akademiet. Ta med deg en kollega, en god venn eller noen du er ekstra glad i, og nyt deilig live jazz med noe godt attåt!",
+    "venue": "Kulturhuset i Bergen",
+    "tags": [
+      "culture",
+      "late-night"
+    ],
+    "sources": [
+      "Kulturhuset i Bergen"
+    ],
+    "starts_at": "2026-12-11T00:00:00+01:00"
+  },
+  {
+    "source": "Bergen Kunsthall",
     "title": "Club SKATEBÅRD, KAROLINSKI & OLA LYSGAARD Sat 12 Dec 23:00, Landmark",
     "url": "https://www.kunsthall.no/en/events/3424-2026-12-12/",
     "city": "Bergen",
     "when": "Sat 23:00",
-    "venue": "Landmark",
     "where": "Landmark",
+    "venue": "Landmark",
     "tags": [
       "culture",
       "late-night",
@@ -53,13 +68,32 @@
     "starts_at": "2026-12-12T23:00:00+01:00"
   },
   {
+    "source": "Kulturhuset i Bergen",
+    "title": "Konsertprogram",
+    "url": "https://www.kulturhusetibergen.no/program?category=Konsertprogram",
+    "city": "Bergen",
+    "when": "Fri 00:00",
+    "where": "Kulturhuset i Bergen",
+    "description": "Kniv og Taffel har i en årrekke «taflet julen inn» med sin Django Reinhardt-inspirerte stringswing og smektende julesanger i jazzversjon - ispedd en solid dose humor. Her er det bare å skaffe seg billett først som sist!",
+    "venue": "Kulturhuset i Bergen",
+    "tags": [
+      "culture",
+      "late-night",
+      "live"
+    ],
+    "sources": [
+      "Kulturhuset i Bergen"
+    ],
+    "starts_at": "2026-12-18T00:00:00+01:00"
+  },
+  {
     "source": "Bergen Kunsthall",
     "title": "Club Digelen x Boghead Records: Stig Paa, Kosmik Attik, Jakob Bakkevoll Sat 19 Dec 22:00, Landmark",
     "url": "https://www.kunsthall.no/en/events/3426-2026-12-19/",
     "city": "Bergen",
     "when": "Sat 22:00",
-    "venue": "Landmark",
     "where": "Landmark",
+    "venue": "Landmark",
     "tags": [
       "culture",
       "late-night",
@@ -76,8 +110,8 @@
     "url": "https://www.kunsthall.no/en/events/3427-2027-01-29/",
     "city": "Bergen",
     "when": "Fri 20:00",
-    "venue": "Landmark",
     "where": "Landmark",
+    "venue": "Landmark",
     "tags": [
       "culture"
     ],
@@ -92,8 +126,8 @@
     "url": "https://www.kunsthall.no/en/events/3428-2027-02-19/",
     "city": "Bergen",
     "when": "Fri 20:30",
-    "venue": "Landmark",
     "where": "Landmark",
+    "venue": "Landmark",
     "tags": [
       "culture"
     ],
@@ -108,8 +142,8 @@
     "url": "https://www.kunsthall.no/en/events/3419-2027-02-26/",
     "city": "Bergen",
     "when": "Fri 21:00",
-    "venue": "Landmark",
     "where": "Landmark",
+    "venue": "Landmark",
     "tags": [
       "culture"
     ],
@@ -124,8 +158,8 @@
     "url": "https://www.kunsthall.no/en/events/3429-2027-03-12/",
     "city": "Bergen",
     "when": "Fri 20:00",
-    "venue": "Landmark",
     "where": "Landmark",
+    "venue": "Landmark",
     "tags": [
       "culture"
     ],
@@ -140,8 +174,8 @@
     "url": "https://www.kunsthall.no/en/events/3420-2027-04-03/",
     "city": "Bergen",
     "when": "Sat 21:00",
-    "venue": "Landmark",
     "where": "Landmark",
+    "venue": "Landmark",
     "tags": [
       "culture"
     ],
@@ -156,8 +190,8 @@
     "url": "https://www.kunsthall.no/en/events/3430-2027-05-21/",
     "city": "Bergen",
     "when": "Fri 20:00",
-    "venue": "Landmark",
     "where": "Landmark",
+    "venue": "Landmark",
     "tags": [
       "culture"
     ],

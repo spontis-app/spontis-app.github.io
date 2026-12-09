@@ -1,21 +1,34 @@
 [
   {
-    "source": "Kulturhuset i Bergen",
-    "title": "Konsertprogram",
-    "url": "https://www.kulturhusetibergen.no/program?category=Konsertprogram",
+    "source": "Bergen Kunsthall",
+    "title": "2026 9 Dec BAS + BAF: Project Stories #16: Tom de Paor (IE) Landmark Conversation",
+    "url": "https://www.kunsthall.no/en/events/3422-2026-12-09/",
     "city": "Bergen",
-    "when": "Wed 00:00",
-    "venue": "Kulturhuset i Bergen",
-    "description": "Som vanlig akkompagnert av sin dyktige makker Gøran Grini. Denne gangen byr de på materiale fra \"I Heard The Bells On Christmas Day\", som ble sluppet 2023, samt låter fra \"Christmas Island\" og andre perler fra Paal Flaatas rikholdige katalog.",
-    "where": "Kulturhuset i Bergen",
+    "when": "Wed 18:45",
+    "where": "Landmark",
+    "venue": "Landmark",
     "tags": [
-      "culture",
-      "late-night",
-      "live"
+      "culture"
     ],
     "sources": [
-      "Kulturhuset i Bergen"
+      "Bergen Kunsthall"
     ],
-    "starts_at": "2026-12-09T00:00:00+01:00"
+    "starts_at": "2026-12-09T18:45:00+01:00"
+  },
+  {
+    "source": "Bergen Kunsthall",
+    "title": "Conversation BAS + BAF: Project Stories #16: Tom de Paor (IE) Wed 9 Dec 18:45, Landmark",
+    "url": "https://www.kunsthall.no/en/events/3422-2026-12-09/",
+    "city": "Bergen",
+    "when": "Wed 18:45",
+    "where": "Landmark",
+    "venue": "Landmark",
+    "tags": [
+      "culture"
+    ],
+    "sources": [
+      "Bergen Kunsthall"
+    ],
+    "starts_at": "2026-12-09T18:45:00+01:00"
   }
 ]
