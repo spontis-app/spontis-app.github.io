@@ -4,27 +4,48 @@
     "title": "Kinovisning",
     "url": "https://www.bergenkino.no/program",
     "city": "Bergen",
-    "venue": "Bergen Kino",
+    "when": "Wed 00:01 • 02:46 • 02:47 (+57 later)",
     "where": "Bergen Kino",
-    "when": "Tue 10:30 • 10:45 • 11:00 (+74 later)",
+    "venue": "Bergen Kino",
     "tags": [
       "cinema",
-      "date"
+      "date",
+      "late-night"
     ],
     "sources": [
       "Bergen Kino"
     ],
-    "starts_at": "2026-12-15T10:30:00+01:00"
+    "starts_at": "2026-12-16T00:01:00+01:00"
+  },
+  {
+    "source": "Kulturhuset i Bergen",
+    "title": "Konferanseprogram",
+    "url": "https://www.kulturhusetibergen.no/program?category=Konferanseprogram",
+    "city": "Bergen",
+    "when": "Fri 00:00",
+    "description": "Vill Vill Vest er en musikk- og bransjefestival som arrangeres i Bergen hver høst. Festivalen består av en konferanse og en musikkfestival og har siden første festivalen i 2016 etablert seg som en viktig musikkfestival og arena for nyetablerte artister.",
+    "where": "Kulturhuset i Bergen",
+    "venue": "Kulturhuset i Bergen",
+    "tags": [
+      "culture",
+      "dj",
+      "late-night",
+      "live"
+    ],
+    "sources": [
+      "Kulturhuset i Bergen"
+    ],
+    "starts_at": "2026-12-18T00:00:00+01:00"
   },
   {
     "source": "Kulturhuset i Bergen",
     "title": "Konsertprogram",
     "url": "https://www.kulturhusetibergen.no/program?category=Konsertprogram",
     "city": "Bergen",
-    "description": "Kniv og Taffel har i en årrekke «taflet julen inn» med sin Django Reinhardt-inspirerte stringswing og smektende julesanger i jazzversjon - ispedd en solid dose humor. Her er det bare å skaffe seg billett først som sist!",
-    "venue": "Kulturhuset i Bergen",
-    "where": "Kulturhuset i Bergen",
     "when": "Fri 00:00",
+    "description": "Kniv og Taffel har i en årrekke «taflet julen inn» med sin Django Reinhardt-inspirerte stringswing og smektende julesanger i jazzversjon - ispedd en solid dose humor. Her er det bare å skaffe seg billett først som sist!",
+    "where": "Kulturhuset i Bergen",
+    "venue": "Kulturhuset i Bergen",
     "tags": [
       "culture",
       "late-night",
@@ -40,9 +61,9 @@
     "title": "Club Digelen x Boghead Records: Stig Paa, Kosmik Attik, Jakob Bakkevoll Sat 19 Dec 22:00, Landmark",
     "url": "https://www.kunsthall.no/en/events/3426-2026-12-19/",
     "city": "Bergen",
-    "venue": "Landmark",
-    "where": "Landmark",
     "when": "Sat 22:00",
+    "where": "Landmark",
+    "venue": "Landmark",
     "tags": [
       "culture",
       "late-night",
@@ -58,10 +79,10 @@
     "title": "Kulturprogram",
     "url": "https://www.kulturhusetibergen.no/program?category=Kulturprogram",
     "city": "Bergen",
-    "description": "I en trommesirkel kommer vi sammen for å spille og ha det gøy! Vi følger ingen spesiell stilart eller tradisjon; - og ingen risikerer å spille feil.",
-    "venue": "Kulturhuset i Bergen",
-    "where": "Kulturhuset i Bergen",
     "when": "Mon 00:00",
+    "description": "I en trommesirkel kommer vi sammen for å spille og ha det gøy! Vi følger ingen spesiell stilart eller tradisjon; - og ingen risikerer å spille feil.",
+    "where": "Kulturhuset i Bergen",
+    "venue": "Kulturhuset i Bergen",
     "tags": [
       "culture",
       "late-night"
@@ -76,9 +97,9 @@
     "title": "Concert Perfect Sounds Forever: Kaja Gunnufsen Fri 29 Jan 20:00, Landmark",
     "url": "https://www.kunsthall.no/en/events/3427-2027-01-29/",
     "city": "Bergen",
-    "venue": "Landmark",
-    "where": "Landmark",
     "when": "Fri 20:00",
+    "where": "Landmark",
+    "venue": "Landmark",
     "tags": [
       "culture"
     ],
@@ -92,9 +113,9 @@
     "title": "Concert UBLU: Glassmanet – albumslipp Fri 19 Feb 20:30, Landmark",
     "url": "https://www.kunsthall.no/en/events/3428-2027-02-19/",
     "city": "Bergen",
-    "venue": "Landmark",
-    "where": "Landmark",
     "when": "Fri 20:30",
+    "where": "Landmark",
+    "venue": "Landmark",
     "tags": [
       "culture"
     ],
@@ -108,9 +129,9 @@
     "title": "Concert KØBER Fri 26 Feb 21:00, Landmark",
     "url": "https://www.kunsthall.no/en/events/3419-2027-02-26/",
     "city": "Bergen",
-    "venue": "Landmark",
-    "where": "Landmark",
     "when": "Fri 21:00",
+    "where": "Landmark",
+    "venue": "Landmark",
     "tags": [
       "culture"
     ],
@@ -124,9 +145,9 @@
     "title": "Concert Emmerhoff & The Melancholy Babies Fri 12 Mar 20:00, Landmark",
     "url": "https://www.kunsthall.no/en/events/3429-2027-03-12/",
     "city": "Bergen",
-    "venue": "Landmark",
-    "where": "Landmark",
     "when": "Fri 20:00",
+    "where": "Landmark",
+    "venue": "Landmark",
     "tags": [
       "culture"
     ],
@@ -140,9 +161,9 @@
     "title": "Concert Mandalai Lamas Sat 3 Apr 21:00, Landmark",
     "url": "https://www.kunsthall.no/en/events/3420-2027-04-03/",
     "city": "Bergen",
-    "venue": "Landmark",
-    "where": "Landmark",
     "when": "Sat 21:00",
+    "where": "Landmark",
+    "venue": "Landmark",
     "tags": [
       "culture"
     ],
@@ -156,9 +177,9 @@
     "title": "Concert Perfect Sounds Forever: Codeine (US) Fri 21 May 20:00, Landmark",
     "url": "https://www.kunsthall.no/en/events/3430-2027-05-21/",
     "city": "Bergen",
-    "venue": "Landmark",
-    "where": "Landmark",
     "when": "Fri 20:00",
+    "where": "Landmark",
+    "venue": "Landmark",
     "tags": [
       "culture"
     ],
