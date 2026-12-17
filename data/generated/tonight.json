@@ -1,1 +1,41 @@
-[]
+[
+  {
+    "source": "Kulturhuset i Bergen",
+    "title": "Konferanseprogram",
+    "url": "https://www.kulturhusetibergen.no/program?category=Konferanseprogram",
+    "city": "Bergen",
+    "venue": "Kulturhuset i Bergen",
+    "description": "Vill Vill Vest er en musikk- og bransjefestival som arrangeres i Bergen hver høst. Festivalen består av en konferanse og en musikkfestival og har siden første festivalen i 2016 etablert seg som en viktig musikkfestival og arena for nyetablerte artister.",
+    "where": "Kulturhuset i Bergen",
+    "when": "Fri 00:00",
+    "tags": [
+      "culture",
+      "dj",
+      "late-night",
+      "live"
+    ],
+    "sources": [
+      "Kulturhuset i Bergen"
+    ],
+    "starts_at": "2026-12-18T00:00:00+01:00"
+  },
+  {
+    "source": "Kulturhuset i Bergen",
+    "title": "Konsertprogram",
+    "url": "https://www.kulturhusetibergen.no/program?category=Konsertprogram",
+    "city": "Bergen",
+    "venue": "Kulturhuset i Bergen",
+    "description": "Kniv og Taffel har i en årrekke «taflet julen inn» med sin Django Reinhardt-inspirerte stringswing og smektende julesanger i jazzversjon - ispedd en solid dose humor. Her er det bare å skaffe seg billett først som sist!",
+    "where": "Kulturhuset i Bergen",
+    "when": "Fri 00:00",
+    "tags": [
+      "culture",
+      "late-night",
+      "live"
+    ],
+    "sources": [
+      "Kulturhuset i Bergen"
+    ],
+    "starts_at": "2026-12-18T00:00:00+01:00"
+  }
+]
