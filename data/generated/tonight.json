@@ -1,1 +1,20 @@
-[]
+[
+  {
+    "source": "Bergen Kunsthall",
+    "title": "2026 19 Dec Digelen x Boghead Records: Stig Paa, Kosmik Attik, Jakob Bakkevoll Landmark Club",
+    "url": "https://www.kunsthall.no/en/events/3426-2026-12-19/",
+    "city": "Bergen",
+    "where": "Landmark",
+    "when": "Sat 22:00",
+    "venue": "Landmark",
+    "tags": [
+      "culture",
+      "late-night",
+      "techno"
+    ],
+    "sources": [
+      "Bergen Kunsthall"
+    ],
+    "starts_at": "2026-12-19T22:00:00+01:00"
+  }
+]

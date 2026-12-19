@@ -1,12 +1,12 @@
 [
   {
     "source": "Bergen Kunsthall",
-    "title": "Club Digelen x Boghead Records: Stig Paa, Kosmik Attik, Jakob Bakkevoll Sat 19 Dec 22:00, Landmark",
+    "title": "2026 19 Dec Digelen x Boghead Records: Stig Paa, Kosmik Attik, Jakob Bakkevoll Landmark Club",
     "url": "https://www.kunsthall.no/en/events/3426-2026-12-19/",
     "city": "Bergen",
-    "venue": "Landmark",
     "where": "Landmark",
     "when": "Sat 22:00",
+    "venue": "Landmark",
     "tags": [
       "culture",
       "late-night",
@@ -22,10 +22,10 @@
     "title": "Kulturprogram",
     "url": "https://www.kulturhusetibergen.no/program?category=Kulturprogram",
     "city": "Bergen",
-    "venue": "Kulturhuset i Bergen",
     "where": "Kulturhuset i Bergen",
     "description": "I en trommesirkel kommer vi sammen for å spille og ha det gøy! Vi følger ingen spesiell stilart eller tradisjon; - og ingen risikerer å spille feil.",
     "when": "Mon 00:00",
+    "venue": "Kulturhuset i Bergen",
     "tags": [
       "culture",
       "late-night"
@@ -40,9 +40,9 @@
     "title": "Concert Perfect Sounds Forever: Kaja Gunnufsen Fri 29 Jan 20:00, Landmark",
     "url": "https://www.kunsthall.no/en/events/3427-2027-01-29/",
     "city": "Bergen",
-    "venue": "Landmark",
     "where": "Landmark",
     "when": "Fri 20:00",
+    "venue": "Landmark",
     "tags": [
       "culture"
     ],
@@ -56,9 +56,9 @@
     "title": "Concert UBLU: Glassmanet – albumslipp Fri 19 Feb 20:30, Landmark",
     "url": "https://www.kunsthall.no/en/events/3428-2027-02-19/",
     "city": "Bergen",
-    "venue": "Landmark",
     "where": "Landmark",
     "when": "Fri 20:30",
+    "venue": "Landmark",
     "tags": [
       "culture"
     ],
@@ -72,9 +72,9 @@
     "title": "Concert KØBER Fri 26 Feb 21:00, Landmark",
     "url": "https://www.kunsthall.no/en/events/3419-2027-02-26/",
     "city": "Bergen",
-    "venue": "Landmark",
     "where": "Landmark",
     "when": "Fri 21:00",
+    "venue": "Landmark",
     "tags": [
       "culture"
     ],
@@ -88,9 +88,9 @@
     "title": "Concert Emmerhoff & The Melancholy Babies Fri 12 Mar 20:00, Landmark",
     "url": "https://www.kunsthall.no/en/events/3429-2027-03-12/",
     "city": "Bergen",
-    "venue": "Landmark",
     "where": "Landmark",
     "when": "Fri 20:00",
+    "venue": "Landmark",
     "tags": [
       "culture"
     ],
@@ -104,9 +104,9 @@
     "title": "Concert Mandalai Lamas Sat 3 Apr 21:00, Landmark",
     "url": "https://www.kunsthall.no/en/events/3420-2027-04-03/",
     "city": "Bergen",
-    "venue": "Landmark",
     "where": "Landmark",
     "when": "Sat 21:00",
+    "venue": "Landmark",
     "tags": [
       "culture"
     ],
@@ -120,9 +120,9 @@
     "title": "Concert Perfect Sounds Forever: Codeine (US) Fri 21 May 20:00, Landmark",
     "url": "https://www.kunsthall.no/en/events/3430-2027-05-21/",
     "city": "Bergen",
-    "venue": "Landmark",
     "where": "Landmark",
     "when": "Fri 20:00",
+    "venue": "Landmark",
     "tags": [
       "culture"
     ],
