@@ -1,20 +1,41 @@
 [
   {
-    "source": "Bergen Kunsthall",
-    "title": "2026 19 Dec Digelen x Boghead Records: Stig Paa, Kosmik Attik, Jakob Bakkevoll Landmark Club",
-    "url": "https://www.kunsthall.no/en/events/3426-2026-12-19/",
+    "source": "Kulturhuset i Bergen",
+    "title": "Konferanseprogram",
+    "url": "https://www.kulturhusetibergen.no/program?category=Konferanseprogram",
     "city": "Bergen",
-    "where": "Landmark",
-    "when": "Sat 22:00",
-    "venue": "Landmark",
+    "description": "Vill Vill Vest er en musikk- og bransjefestival som arrangeres i Bergen hver høst. Festivalen består av en konferanse og en musikkfestival og har siden første festivalen i 2016 etablert seg som en viktig musikkfestival og arena for nyetablerte artister.",
+    "when": "Mon 00:00",
+    "where": "Kulturhuset i Bergen",
+    "venue": "Kulturhuset i Bergen",
+    "tags": [
+      "culture",
+      "dj",
+      "late-night",
+      "live"
+    ],
+    "sources": [
+      "Kulturhuset i Bergen"
+    ],
+    "starts_at": "2026-12-21T00:00:00+01:00"
+  },
+  {
+    "source": "Kulturhuset i Bergen",
+    "title": "Konsertprogram",
+    "url": "https://www.kulturhusetibergen.no/program?category=Konsertprogram",
+    "city": "Bergen",
+    "description": "OBS! FLYTTET TIL 21. DESEMBER!",
+    "when": "Mon 00:00",
+    "where": "Kulturhuset i Bergen",
+    "venue": "Kulturhuset i Bergen",
     "tags": [
       "culture",
       "late-night",
-      "techno"
+      "live"
     ],
     "sources": [
-      "Bergen Kunsthall"
+      "Kulturhuset i Bergen"
     ],
-    "starts_at": "2026-12-19T22:00:00+01:00"
+    "starts_at": "2026-12-21T00:00:00+01:00"
   }
 ]
