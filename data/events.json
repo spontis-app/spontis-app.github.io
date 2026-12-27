@@ -6,7 +6,7 @@
     "city": "Bergen",
     "venue": "Bergen Kino",
     "where": "Bergen Kino",
-    "when": "Sat 10:15 • 10:30 • 10:45 (+77 later)",
+    "when": "Sun 10:15 • 10:30 • 10:45 (+75 later)",
     "tags": [
       "cinema",
       "date"
@@ -14,7 +14,7 @@
     "sources": [
       "Bergen Kino"
     ],
-    "starts_at": "2026-12-26T10:15:00+01:00"
+    "starts_at": "2026-12-27T10:15:00+01:00"
   },
   {
     "source": "Kulturhuset i Bergen",
@@ -23,8 +23,8 @@
     "city": "Bergen",
     "venue": "Kulturhuset i Bergen",
     "where": "Kulturhuset i Bergen",
-    "description": "Vill Vill Vest er en musikk- og bransjefestival som arrangeres i Bergen hver høst. Festivalen består av en konferanse og en musikkfestival og har siden første festivalen i 2016 etablert seg som en viktig musikkfestival og arena for nyetablerte artister.",
     "when": "Tue 00:00",
+    "description": "Vill Vill Vest er en musikk- og bransjefestival som arrangeres i Bergen hver høst. Festivalen består av en konferanse og en musikkfestival og har siden første festivalen i 2016 etablert seg som en viktig musikkfestival og arena for nyetablerte artister.",
     "tags": [
       "culture",
       "dj",
@@ -43,8 +43,8 @@
     "city": "Bergen",
     "venue": "Kulturhuset i Bergen",
     "where": "Kulturhuset i Bergen",
-    "description": "Romjulen er tiden for ribberester, familieselskap og økonomisk fornektelse. Midt i alt dette kommer Blakk til Kulturhuset i Bergen 29. desember med den nye juleplaten \"Blakk til jul\".",
     "when": "Tue 00:00",
+    "description": "Romjulen er tiden for ribberester, familieselskap og økonomisk fornektelse. Midt i alt dette kommer Blakk til Kulturhuset i Bergen 29. desember med den nye juleplaten \"Blakk til jul\".",
     "tags": [
       "culture",
       "late-night",
@@ -62,8 +62,8 @@
     "city": "Bergen",
     "venue": "Kulturhuset i Bergen",
     "where": "Kulturhuset i Bergen",
-    "description": "I en trommesirkel kommer vi sammen for å spille og ha det gøy! Vi følger ingen spesiell stilart eller tradisjon; - og ingen risikerer å spille feil.",
     "when": "Mon 00:00",
+    "description": "I en trommesirkel kommer vi sammen for å spille og ha det gøy! Vi følger ingen spesiell stilart eller tradisjon; - og ingen risikerer å spille feil.",
     "tags": [
       "culture",
       "late-night"
