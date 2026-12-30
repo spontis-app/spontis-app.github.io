@@ -5,8 +5,8 @@
     "url": "https://www.bergenkino.no/program",
     "city": "Bergen",
     "venue": "Bergen Kino",
-    "when": "Tue 10:15 • 10:30 • 10:45 (+66 later)",
     "where": "Bergen Kino",
+    "when": "Wed 10:15 • 10:30 • 10:45 (+73 later)",
     "tags": [
       "cinema",
       "date"
@@ -14,6 +14,6 @@
     "sources": [
       "Bergen Kino"
     ],
-    "starts_at": "2026-12-29T10:15:00+01:00"
+    "starts_at": "2026-12-30T10:15:00+01:00"
   }
 ]

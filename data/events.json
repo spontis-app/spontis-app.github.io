@@ -5,8 +5,8 @@
     "url": "https://www.bergenkino.no/program",
     "city": "Bergen",
     "venue": "Bergen Kino",
-    "when": "Tue 10:15 • 10:30 • 10:45 (+66 later)",
     "where": "Bergen Kino",
+    "when": "Wed 10:15 • 10:30 • 10:45 (+73 later)",
     "tags": [
       "cinema",
       "date"
@@ -14,17 +14,17 @@
     "sources": [
       "Bergen Kino"
     ],
-    "starts_at": "2026-12-29T10:15:00+01:00"
+    "starts_at": "2026-12-30T10:15:00+01:00"
   },
   {
     "source": "Kulturhuset i Bergen",
     "title": "Kulturprogram",
     "url": "https://www.kulturhusetibergen.no/program?category=Kulturprogram",
     "city": "Bergen",
-    "description": "I en trommesirkel kommer vi sammen for å spille og ha det gøy! Vi følger ingen spesiell stilart eller tradisjon; - og ingen risikerer å spille feil.",
     "venue": "Kulturhuset i Bergen",
-    "when": "Mon 00:00",
     "where": "Kulturhuset i Bergen",
+    "when": "Mon 00:00",
+    "description": "I en trommesirkel kommer vi sammen for å spille og ha det gøy! Vi følger ingen spesiell stilart eller tradisjon; - og ingen risikerer å spille feil.",
     "tags": [
       "culture",
       "late-night"
@@ -35,13 +35,32 @@
     "starts_at": "2027-01-11T00:00:00+01:00"
   },
   {
+    "source": "Kulturhuset i Bergen",
+    "title": "Konsertprogram",
+    "url": "https://www.kulturhusetibergen.no/program?category=Konsertprogram",
+    "city": "Bergen",
+    "venue": "Kulturhuset i Bergen",
+    "where": "Kulturhuset i Bergen",
+    "when": "Sat 00:00",
+    "description": "Med ungt pågangsmot, fengande låter og ei unik stemme, skilde ho seg umiddelbart ut i mengda. Allereie eit år etter debuten kom oppfølgaren «I Just Wanna Know It All» som blei nominert til Spellemannprisen.",
+    "tags": [
+      "culture",
+      "late-night",
+      "live"
+    ],
+    "sources": [
+      "Kulturhuset i Bergen"
+    ],
+    "starts_at": "2027-01-16T00:00:00+01:00"
+  },
+  {
     "source": "Bergen Kunsthall",
     "title": "Concert Perfect Sounds Forever: Kaja Gunnufsen Fri 29 Jan 20:00, Landmark",
     "url": "https://www.kunsthall.no/en/events/3427-2027-01-29/",
     "city": "Bergen",
     "venue": "Landmark",
-    "when": "Fri 20:00",
     "where": "Landmark",
+    "when": "Fri 20:00",
     "tags": [
       "culture"
     ],
@@ -56,8 +75,8 @@
     "url": "https://www.kunsthall.no/en/events/3428-2027-02-19/",
     "city": "Bergen",
     "venue": "Landmark",
-    "when": "Fri 20:30",
     "where": "Landmark",
+    "when": "Fri 20:30",
     "tags": [
       "culture"
     ],
@@ -72,8 +91,8 @@
     "url": "https://www.kunsthall.no/en/events/3419-2027-02-26/",
     "city": "Bergen",
     "venue": "Landmark",
-    "when": "Fri 21:00",
     "where": "Landmark",
+    "when": "Fri 21:00",
     "tags": [
       "culture"
     ],
@@ -88,8 +107,8 @@
     "url": "https://www.kunsthall.no/en/events/3429-2027-03-12/",
     "city": "Bergen",
     "venue": "Landmark",
-    "when": "Fri 20:00",
     "where": "Landmark",
+    "when": "Fri 20:00",
     "tags": [
       "culture"
     ],
@@ -104,8 +123,8 @@
     "url": "https://www.kunsthall.no/en/events/3420-2027-04-03/",
     "city": "Bergen",
     "venue": "Landmark",
-    "when": "Sat 21:00",
     "where": "Landmark",
+    "when": "Sat 21:00",
     "tags": [
       "culture"
     ],
@@ -120,8 +139,8 @@
     "url": "https://www.kunsthall.no/en/events/3430-2027-05-21/",
     "city": "Bergen",
     "venue": "Landmark",
-    "when": "Fri 20:00",
     "where": "Landmark",
+    "when": "Fri 20:00",
     "tags": [
       "culture"
     ],
