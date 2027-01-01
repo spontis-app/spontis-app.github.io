@@ -5,7 +5,7 @@
     "url": "https://www.bergenkino.no/program",
     "city": "Bergen",
     "where": "Bergen Kino",
-    "when": "Thu 10:45 • 11:00 • 11:15 (+10 later)",
+    "when": "Fri 10:15 • 10:30 • 10:45 (+74 later)",
     "venue": "Bergen Kino",
     "tags": [
       "cinema",
@@ -14,25 +14,7 @@
     "sources": [
       "Bergen Kino"
     ],
-    "starts_at": "2026-12-31T10:45:00+01:00"
-  },
-  {
-    "source": "Bergen Kunsthall",
-    "title": "2026 31 Dec NYTTÅRSFESTEN PÅ LANDMARK: Blitzner, Murt & Arlind, Roberta & Ghanamannen Landmark Club",
-    "url": "https://www.kunsthall.no/en/events/3432-2026-12-31/",
-    "city": "Bergen",
-    "where": "Landmark",
-    "when": "Thu 23:00",
-    "venue": "Landmark",
-    "tags": [
-      "culture",
-      "late-night",
-      "techno"
-    ],
-    "sources": [
-      "Bergen Kunsthall"
-    ],
-    "starts_at": "2026-12-31T23:00:00+01:00"
+    "starts_at": "2027-01-01T10:15:00+01:00"
   },
   {
     "source": "Kulturhuset i Bergen",
@@ -41,8 +23,8 @@
     "city": "Bergen",
     "where": "Kulturhuset i Bergen",
     "when": "Mon 00:00",
-    "venue": "Kulturhuset i Bergen",
     "description": "Vill Vill Vest er en musikk- og bransjefestival som arrangeres i Bergen hver høst. Festivalen består av en konferanse og en musikkfestival og har siden første festivalen i 2016 etablert seg som en viktig musikkfestival og arena for nyetablerte artister.",
+    "venue": "Kulturhuset i Bergen",
     "tags": [
       "culture",
       "dj",
@@ -61,8 +43,8 @@
     "city": "Bergen",
     "where": "Kulturhuset i Bergen",
     "when": "Mon 00:00",
-    "venue": "Kulturhuset i Bergen",
     "description": "I en trommesirkel kommer vi sammen for å spille og ha det gøy! Vi følger ingen spesiell stilart eller tradisjon; - og ingen risikerer å spille feil.",
+    "venue": "Kulturhuset i Bergen",
     "tags": [
       "culture",
       "late-night"
@@ -79,8 +61,8 @@
     "city": "Bergen",
     "where": "Kulturhuset i Bergen",
     "when": "Sat 00:00",
-    "venue": "Kulturhuset i Bergen",
     "description": "Med ungt pågangsmot, fengande låter og ei unik stemme, skilde ho seg umiddelbart ut i mengda. Allereie eit år etter debuten kom oppfølgaren «I Just Wanna Know It All» som blei nominert til Spellemannprisen.",
+    "venue": "Kulturhuset i Bergen",
     "tags": [
       "culture",
       "late-night",
